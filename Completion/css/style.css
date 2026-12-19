@@ -1,0 +1,44 @@
+
+.table {
+  padding: 20px;
+  background: #f0f0f0;
+border: 10px solid;
+font-size: 15px
+
+
+}
+td:hover {
+background: grey;
+color: darkblue;
+font-size: 17px;
+}
+
+h1 {
+  color: #333;
+}
+td {
+border: 5px solid;
+border-radius: 10px;
+}
+
+td:active {
+color: white;
+background: black;
+font-weight: bold;
+}
+
+td:active {
+color: white;
+background: black;
+font-weight: bold;
+}
+
+.box {
+background: light-grey;
+border: 10px dashed; 
+
+}
+
+.moto {
+margin: -5px 250px;
+}
